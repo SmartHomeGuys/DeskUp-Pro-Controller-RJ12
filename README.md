@@ -1,7 +1,7 @@
 # DeskUp Pro - Standing Desk Controller (RJ12)
 <table border="0">
   <tr>
-    <td><a href="#%EF%B8%8F-check-compatibility">Check compatibility</a></td>
+    <td><a href="docs/compatibility.md">Check compatibility</a></td>
     <td><a href="docs/setup">Setup</a></td>
     <td><a href="docs/configuration">Configure</a></td>
     <td><a href="docs/diy">DIY</a></td>
@@ -57,17 +57,8 @@ Images below show DeskUp Pro v2. The original v1 will always remain open source 
 
 
 ## ⚠️ Check Compatibility
-There is **no guarantee** that the DeskUp Pro device will work with your desk as desk manufacturers can change their specifications at anytime even on the same model number.
+Before you proceed check the compatibility of your [desk here](docs/compatibility.md).
 
-- This is a product of reverse engineering, so until you try it on your desk there is no way to be 100% certain that it will or won't work.
-
-- Any standing desk that has a free RJ11 / RJ12 port could be compatible.
-
-- Before you proceed check the compatibility of your [desk here](docs/compatibility.md).
-
-You should understand the risks before purchasing, it's your responsibility to determine if its fit for your purpose. 
-
-_This is a product of reverse engineered code where each of the desks functions were extracted by the community, not us [and can be found here](/docs/diy/desk-hex-codes.md). 
 If you need help to determine if your desk might be compatible the community sites in the [need help section](#need-help) are a great place to go for advice._
 
 

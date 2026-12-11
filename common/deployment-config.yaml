@@ -26,5 +26,5 @@ captive_portal:
 improv_serial:
 
 # For configuring Wi-Fi on an ESP32 device by using Bluetooth Low Energy (BLE) to receive the credentials.
-esp32_improv:
+improv_ble:
   authorizer: none
